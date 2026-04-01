@@ -1,0 +1,144 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: black;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #0a0a0a;
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+.navbar h2 {
+  cursor: pointer;
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.nav-links span {
+  margin: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links span:hover {
+  color: #00ffcc;
+}
+
+/* HERO */
+.hero {
+  height: 320px;
+  background: url("https://source.unsplash.com/1600x500/?luxury,shopping") no-repeat center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 0 0 25px #00ffcc;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* MAIN */
+.content {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 230px;
+  background: #0a0a0a;
+  padding: 20px;
+  box-shadow: 0 0 10px #00ffcc;
+  min-height: 100vh;
+}
+
+.sidebar p {
+  margin: 15px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar p:hover {
+  color: #00ffcc;
+  transform: translateX(5px);
+}
+
+/* PRODUCTS */
+.products {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: #111;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.2);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* TEXT */
+.card h4 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #00ffcc;
+}
+
+/* BUTTON */
+.card button {
+  background: #00ffcc;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #00c896;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    display: none;
+  }
+}

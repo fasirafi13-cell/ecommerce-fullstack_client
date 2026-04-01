@@ -1,0 +1,61 @@
+.payment {
+  background: black;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-box {
+  background: #111;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.payment-box input,
+.payment-box textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.payment-box textarea {
+  resize: none;
+  height: 80px;
+}
+
+.methods {
+  margin: 10px 0;
+}
+
+.methods label {
+  display: block;
+  margin: 5px 0;
+}
+
+.payment-box button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #00ffcc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.success {
+  text-align: center;
+}
+
+.success h1 {
+  color: #00ffcc;
+}
